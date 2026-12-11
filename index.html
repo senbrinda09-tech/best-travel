@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation de billets de bus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="resultat.php" method="POST">
+    <header class="container">
+        <h1>Bienvenue sur notre site de réservation de billets de bus</h1>
+        <nav> 
+        <!--burger -->
+        <div class="burger" onclick="ouvrirMenu()">☰</div>
+        <!--menu -->
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="resultat.php">Resultat</a></li>
+                <li><a href="reservation.php">Réservation</a></li>
+                <li><a href="paiement.html">Paiement</a></li>
+                <li><a href="confirmation.html">Confirmation</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        <div class="bloc-texte">
+            <h1><marquee>Voyagez en toute sérénité avec </marquee></h1><br>
+            <span style="color: orange; font-weight: bold; font-size: 20px;">BEST VOYAGE</span>
+            <div class="search-box">
+                <select name="depart" id="depart" required>
+                    <option value="" disabled selected>Ville de départ</option>
+                    <option value="Douala">Douala</option>
+                    <option value="Bafang">Bafang</option>
+                    <option value="Yaoundé">Yaoundé</option>
+                    <option value="Bamenda">Bamenda</option>
+                    <option value="Bertoua">Bertoua</option>
+                </select>
+                    <select name="destination" id="destination" required>
+                    <option value="" disabled selected>destination</option>
+                    <option value="Douala">Douala</option>
+                    <option value="Bafang">Bafang</option>
+                    <option value="Yaoundé">Yaoundé</option>
+                    <option value="Bamenda">Bamenda</option>
+                    <option value="Bertoua">Bertoua</option>
+                </select>
+                <input type="date" id="date" name="date" required>
+                <select name="passagers" id="passagers">
+                    <option value="" disabled selected>Nombre de passagers</option>
+                    <option value="1">1 Passager</option>
+                    <option value="2">2 Passagers</option>
+                    <option value="3">3 Passagers</option>
+                    <option value="4">4 Passagers</option>
+                    <option value="5">5 Passagers</option>
+                </select>
+                <button class="btn">Rechercher</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+  <p>Mon Site - Fait par Brinda</p>
+                <a href="index.html">Accueil</a>
+                <a href="resultat.php">Resultat</a>
+                <a href="reservation.php">Réservation</a>
+                <a href="paiement.html">Paiement</a>
+                <a href="confirmation.html">Confirmation</a>
+  <p>WhatsApp : 654 17 08 07 - Douala, Cameroun</p>
+  <p>© 2026 - Tous droits réservés</p>
+</footer>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
